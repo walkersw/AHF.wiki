@@ -1,8 +1,6 @@
 Welcome to the AHF wiki!
 ========================
 
-[[https://github.com/walkersw/felicity-finite-element-toolbox/blob/master/images/FELICITY_Logo_Pic.jpg|alt=Welcome to the FELICITY wiki!]]
-
 AHF: A C++ Mesh Class For The Array-based Half-Facet Data Structure
 -------------------------------------------------------------------
 
