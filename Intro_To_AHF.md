@@ -1,8 +1,6 @@
 Introduction to the AHF Mesh Data Structure
 ===========================================
 
-# Introduction
-
 Unstructured meshes provide the scaffold for many kinds of numerical methods, especially Finite Element Methods (FEM).  This software provides a C++ class for managing and manipulating unstructured simplex meshes.  It is based on the Array-based Half-Facet (AHF) data structure, presented here:
 
 ```
